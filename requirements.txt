@@ -1,0 +1,7 @@
+numpy
+matplotlib
+pygame
+gymnasium
+torch
+torchvision
+flloat
